@@ -1,0 +1,963 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#0037B0" id="metaTheme">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>Shivay Digital Marketing Agency — Daily Solutions Agency</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    /* Theme 1: Cobalt, Violet & Amber Multi-Color (Default) */
+    :root, [data-theme="cobalt"] {
+      --bg: #F4F6FF;
+      --bg-mesh:
+        radial-gradient(circle at 6% 8%, rgba(37, 99, 235, 0.36) 0%, transparent 44%),
+        radial-gradient(circle at 94% 14%, rgba(245, 158, 11, 0.34) 0%, transparent 42%),
+        radial-gradient(circle at 12% 52%, rgba(236, 72, 153, 0.24) 0%, transparent 46%),
+        radial-gradient(circle at 86% 62%, rgba(124, 58, 237, 0.24) 0%, transparent 44%),
+        radial-gradient(circle at 50% 94%, rgba(16, 185, 129, 0.28) 0%, transparent 48%),
+        linear-gradient(155deg, #E0ECFF 0%, #FCE7F3 38%, #F3E8FF 68%, #FEF3C7 100%);
+      --hero-grad: linear-gradient(135deg, rgba(37, 99, 235, 0.14) 0%, rgba(236, 72, 153, 0.10) 48%, rgba(245, 158, 11, 0.15) 100%);
+      --ribbon-grad: linear-gradient(90deg, #1D4ED8, #7C3AED, #DB2777, #D97706, #16A34A);
+      --surface: rgba(255, 255, 255, 0.92);
+      --surface-low: rgba(243, 242, 254, 0.92);
+      --text: #1A1B23;
+      --muted: #434655;
+      --border: #C4C5D7;
+      --primary: #0037B0;
+      --primary-depth: #002070;
+      --on-primary: #FFFFFF;
+      --accent: #904D00;
+      --accent-container: #FFDCC3;
+      --on-accent-container: #2F1500;
+      --wa: #15803D;
+      --wa-depth: #0F592A;
+      --card-shadow: 0 8px 0 -2px #D5D9EE, 0 16px 32px -8px rgba(29, 78, 216, 0.20);
+    }
+    html.dark[data-theme="cobalt"], html.dark:not([data-theme]) {
+      --bg: #0D1120;
+      --bg-mesh:
+        radial-gradient(circle at 8% 10%, rgba(59, 130, 246, 0.36) 0%, transparent 45%),
+        radial-gradient(circle at 92% 16%, rgba(245, 158, 11, 0.28) 0%, transparent 42%),
+        radial-gradient(circle at 14% 55%, rgba(236, 72, 153, 0.24) 0%, transparent 46%),
+        radial-gradient(circle at 86% 65%, rgba(139, 92, 246, 0.28) 0%, transparent 45%),
+        radial-gradient(circle at 50% 94%, rgba(16, 185, 129, 0.26) 0%, transparent 48%),
+        linear-gradient(155deg, #0B1021 0%, #1E1028 45%, #0D1F24 100%);
+      --hero-grad: linear-gradient(135deg, rgba(59, 130, 246, 0.18) 0%, rgba(236, 72, 153, 0.14) 50%, rgba(245, 158, 11, 0.16) 100%);
+      --ribbon-grad: linear-gradient(90deg, #60A5FA, #A78BFA, #F472B6, #FBBF24, #34D399);
+      --surface: rgba(24, 27, 42, 0.92);
+      --surface-low: rgba(30, 34, 54, 0.92);
+      --text: #EEF0FA;
+      --muted: #C4C8DF;
+      --border: #434866;
+      --primary: #B7C4FF;
+      --primary-depth: #6B82E8;
+      --on-primary: #002682;
+      --accent: #FFB77D;
+      --accent-container: #6E3900;
+      --on-accent-container: #FFDCC3;
+      --wa: #15803D;
+      --wa-depth: #0F592A;
+      --card-shadow: 0 8px 0 -2px #090C18, 0 16px 32px -8px rgba(0, 0, 0, 0.55);
+    }
+
+    /* Theme 2: Saffron, Rose & Teal Multi-Color */
+    [data-theme="saffron"] {
+      --bg: #FFF5F2;
+      --bg-mesh:
+        radial-gradient(circle at 10% 10%, rgba(234, 88, 12, 0.26) 0%, transparent 45%),
+        radial-gradient(circle at 90% 18%, rgba(219, 39, 119, 0.22) 0%, transparent 44%),
+        radial-gradient(circle at 15% 62%, rgba(245, 158, 11, 0.24) 0%, transparent 46%),
+        radial-gradient(circle at 86% 84%, rgba(13, 148, 136, 0.22) 0%, transparent 46%),
+        linear-gradient(160deg, #FFF5F0 0%, #FDF2F8 50%, #F0FDFA 100%);
+      --hero-grad: linear-gradient(135deg, rgba(234, 88, 12, 0.12) 0%, rgba(219, 39, 119, 0.09) 50%, rgba(13, 148, 136, 0.11) 100%);
+      --ribbon-grad: linear-gradient(90deg, #C2410C, #DB2777, #D97706, #0F766E);
+      --surface: rgba(255, 255, 255, 0.92);
+      --surface-low: rgba(255, 241, 237, 0.92);
+      --text: #261814;
+      --muted: #59413A;
+      --border: #E1BFB5;
+      --primary: #9B2F00;
+      --primary-depth: #681D00;
+      --on-primary: #FFFFFF;
+      --accent: #006A63;
+      --accent-container: #72F7EA;
+      --on-accent-container: #00201D;
+      --wa: #15803D;
+      --wa-depth: #0F592A;
+      --card-shadow: 0 8px 0 -2px #F2CFC4, 0 16px 32px -8px rgba(155, 47, 0, 0.16);
+    }
+    html.dark[data-theme="saffron"] {
+      --bg: #1D100C;
+      --bg-mesh:
+        radial-gradient(circle at 10% 10%, rgba(234, 88, 12, 0.30) 0%, transparent 46%),
+        radial-gradient(circle at 90% 18%, rgba(236, 72, 153, 0.24) 0%, transparent 44%),
+        radial-gradient(circle at 15% 65%, rgba(245, 158, 11, 0.22) 0%, transparent 46%),
+        radial-gradient(circle at 86% 85%, rgba(20, 184, 166, 0.22) 0%, transparent 46%),
+        linear-gradient(160deg, #1E100C 0%, #27121E 50%, #0F2020 100%);
+      --hero-grad: linear-gradient(135deg, rgba(234, 88, 12, 0.16) 0%, rgba(236, 72, 153, 0.12) 50%, rgba(20, 184, 166, 0.14) 100%);
+      --ribbon-grad: linear-gradient(90deg, #FB923C, #F472B6, #FBBF24, #2DD4BF);
+      --surface: rgba(38, 24, 20, 0.92);
+      --surface-low: rgba(46, 30, 25, 0.92);
+      --text: #F7DDD6;
+      --muted: #E1BFB5;
+      --border: #59413A;
+      --primary: #FFB59D;
+      --primary-depth: #D67A5C;
+      --on-primary: #5D1800;
+      --accent: #51DBCE;
+      --accent-container: #00504A;
+      --on-accent-container: #72F7EA;
+      --wa: #15803D;
+      --wa-depth: #0F592A;
+      --card-shadow: 0 8px 0 -2px #140A07, 0 16px 32px -8px rgba(0, 0, 0, 0.55);
+    }
+
+    /* Theme 3: Emerald, Cyan & Gold Multi-Color */
+    [data-theme="emerald"] {
+      --bg: #F2FBF6;
+      --bg-mesh:
+        radial-gradient(circle at 10% 10%, rgba(5, 150, 105, 0.26) 0%, transparent 46%),
+        radial-gradient(circle at 90% 18%, rgba(8, 145, 178, 0.24) 0%, transparent 44%),
+        radial-gradient(circle at 18% 62%, rgba(79, 70, 229, 0.18) 0%, transparent 48%),
+        radial-gradient(circle at 86% 84%, rgba(217, 119, 6, 0.22) 0%, transparent 46%),
+        linear-gradient(160deg, #ECFDF5 0%, #ECFEFF 50%, #FEFCE8 100%);
+      --hero-grad: linear-gradient(135deg, rgba(5, 150, 105, 0.12) 0%, rgba(8, 145, 178, 0.10) 50%, rgba(217, 119, 6, 0.12) 100%);
+      --ribbon-grad: linear-gradient(90deg, #059669, #0891B2, #4F46E5, #D97706);
+      --surface: rgba(255, 255, 255, 0.92);
+      --surface-low: rgba(239, 245, 239, 0.92);
+      --text: #171D19;
+      --muted: #3D4A42;
+      --border: #BCCAC0;
+      --primary: #006948;
+      --primary-depth: #004730;
+      --on-primary: #FFFFFF;
+      --accent: #855300;
+      --accent-container: #FFDDB8;
+      --on-accent-container: #2A1700;
+      --wa: #15803D;
+      --wa-depth: #0F592A;
+      --card-shadow: 0 8px 0 -2px #D2E2D6, 0 16px 32px -8px rgba(0, 105, 72, 0.16);
+    }
+    html.dark[data-theme="emerald"] {
+      --bg: #0D1612;
+      --bg-mesh:
+        radial-gradient(circle at 10% 10%, rgba(16, 185, 129, 0.30) 0%, transparent 46%),
+        radial-gradient(circle at 90% 18%, rgba(6, 182, 212, 0.24) 0%, transparent 44%),
+        radial-gradient(circle at 16% 65%, rgba(99, 102, 241, 0.22) 0%, transparent 48%),
+        radial-gradient(circle at 86% 85%, rgba(245, 158, 11, 0.22) 0%, transparent 46%),
+        linear-gradient(160deg, #0A1612 0%, #0C1C26 50%, #1A160B 100%);
+      --hero-grad: linear-gradient(135deg, rgba(16, 185, 129, 0.16) 0%, rgba(6, 182, 212, 0.14) 50%, rgba(245, 158, 11, 0.14) 100%);
+      --ribbon-grad: linear-gradient(90deg, #34D399, #22D3EE, #818CF8, #FBBF24);
+      --surface: rgba(23, 29, 25, 0.92);
+      --surface-low: rgba(27, 35, 30, 0.92);
+      --text: #DEE4DE;
+      --muted: #BCCAC0;
+      --border: #3D4A42;
+      --primary: #68DBA9;
+      --primary-depth: #33A878;
+      --on-primary: #003825;
+      --accent: #FFB95F;
+      --accent-container: #653E00;
+      --on-accent-container: #FFDDB8;
+      --wa: #15803D;
+      --wa-depth: #0F592A;
+      --card-shadow: 0 8px 0 -2px #080D0A, 0 16px 32px -8px rgba(0, 0, 0, 0.55);
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html, body { overscroll-behavior-y: contain; touch-action: manipulation; }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      background-image: var(--bg-mesh);
+      background-attachment: fixed;
+      color: var(--text);
+      margin: 0;
+      padding-bottom: calc(86px + env(safe-area-inset-bottom, 0px));
+      transition: background 0.25s ease, color 0.25s ease;
+    }
+    @media (min-width: 768px) {
+      body { padding-bottom: 32px; }
+    }
+    .material-symbols-outlined {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      overflow: hidden; white-space: nowrap; vertical-align: middle; font-size: 20px;
+    }
+    .page { display: none; }
+    .page.active { display: block; animation: fadeUp 0.22s ease-out; }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .stage-3d { perspective: 900px; }
+    .hero-card-3d {
+      background-color: var(--surface);
+      background-image: var(--hero-grad);
+      border: 1.5px solid var(--border);
+      border-radius: 20px;
+      box-shadow: var(--card-shadow);
+      transform-style: preserve-3d;
+      overflow: hidden;
+      transition: transform 0.18s ease-out, box-shadow 0.2s ease;
+    }
+    .card-3d {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      box-shadow: 0 5px 0 -1px var(--border), 0 10px 20px -6px rgba(0, 0, 0, 0.08);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .card-3d:active {
+      transform: translateY(2px);
+      box-shadow: 0 2px 0 -1px var(--border);
+    }
+
+    .cube-wrap { width: 46px; height: 46px; perspective: 260px; flex-shrink: 0; }
+    .cube-3d { width: 100%; height: 100%; position: relative; transform-style: preserve-3d; transform: rotateX(-16deg) rotateY(26deg); }
+    .cube-face {
+      position: absolute; inset: 7px; border-radius: 7px;
+      border: 1.5px solid rgba(255,255,255,0.55);
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 800; font-size: 13px; color: #FFFFFF; backface-visibility: hidden;
+    }
+    .face-f { transform: translateZ(16px); background: #0037B0; }
+    .face-b { transform: rotateY(180deg) translateZ(16px); background: #5B21B6; }
+    .face-r { transform: rotateY(90deg) translateZ(16px); background: #047857; }
+    .face-l { transform: rotateY(-90deg) translateZ(16px); background: #BE123C; }
+    .face-t { transform: rotateX(90deg) translateZ(16px); background: #B45309; color: #FFFFFF; }
+
+    .btn-3d-primary {
+      background: var(--primary); color: var(--on-primary); font-weight: 700;
+      border-radius: 12px; min-height: 44px; padding: 10px 14px;
+      box-shadow: 0 4px 0 var(--primary-depth);
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      transition: transform 0.1s ease, box-shadow 0.1s ease;
+    }
+    .btn-3d-primary:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--primary-depth); }
+    .btn-3d-outline {
+      background: var(--surface-low); color: var(--text); border: 1.5px solid var(--border);
+      font-weight: 700; border-radius: 12px; min-height: 44px; padding: 10px 14px;
+      box-shadow: 0 4px 0 var(--border);
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      transition: transform 0.1s ease, box-shadow 0.1s ease;
+    }
+    .btn-3d-outline:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--border); }
+    .btn-3d-wa {
+      background: var(--wa); color: #FFFFFF; font-weight: 700;
+      border-radius: 12px; min-height: 44px; padding: 10px 14px;
+      box-shadow: 0 4px 0 var(--wa-depth);
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      transition: transform 0.1s ease, box-shadow 0.1s ease;
+    }
+    .btn-3d-wa:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--wa-depth); }
+
+    .lang-btn { padding: 5px 8px; font-size: 11px; font-weight: 700; border-radius: 8px; color: var(--muted); }
+    .lang-btn.active { background: var(--primary); color: var(--on-primary); }
+    .desk-nav-btn { padding: 6px 10px; font-size: 13px; font-weight: 700; border-radius: 8px; color: var(--muted); }
+    .desk-nav-btn.active { background: var(--surface-low); color: var(--primary); }
+    .tab-btn {
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 2px; font-size: 11px; font-weight: 600; color: var(--muted);
+    }
+    .tab-btn.active { color: var(--primary); }
+    .tab-btn.active .material-symbols-outlined { font-variation-settings: 'FILL' 1; }
+
+    .modal-backdrop {
+      position: fixed; inset: 0; z-index: 60; background: rgba(10, 12, 18, 0.75);
+      display: none; align-items: flex-end; justify-content: center; padding: 12px;
+    }
+    .modal-backdrop.open { display: flex; }
+    @media (min-width: 640px) { .modal-backdrop { align-items: center; } }
+  </style>
+</head>
+<body class="min-h-[884px] antialiased" data-stitch-vh="min-h-[884px]===min-h-screen">
+  <!-- Sticky Top App Bar -->
+  <header class="sticky top-0 z-40 h-14 px-3.5 md:px-6 flex items-center justify-between border-b" style="background: var(--surface); border-color: var(--border); border-top: 3px solid transparent; border-image: var(--ribbon-grad) 1;">
+    <button onclick="showPage(&#39;home&#39;)" class="flex items-center gap-2 text-left">
+      <svg width="32" height="32" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="sdLogoGrad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#1D4ED8"></stop>
+            <stop offset="55%" stop-color="#6D28D9"></stop>
+            <stop offset="100%" stop-color="#D97706"></stop>
+          </linearGradient>
+        </defs>
+        <rect width="40" height="40" rx="10" fill="url(#sdLogoGrad)"></rect>
+        <path d="M20 7V34" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"></path>
+        <path d="M20 5.5L17.8 10.5H22.2L20 5.5Z" fill="#FFFFFF"></path>
+        <path d="M12.5 10.5C12.5 15.8 15.6 18 20 18C24.4 18 27.5 15.8 27.5 10.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"></path>
+        <path d="M12.5 8.5L10.8 12.2H14.2L12.5 8.5Z" fill="#FFFFFF"></path>
+        <path d="M27.5 8.5L25.8 12.2H29.2L27.5 8.5Z" fill="#FFFFFF"></path>
+        <path d="M14.5 21.5H25.5L20 25L25.5 28.5H14.5L20 25L14.5 21.5Z" fill="#FBBF24" stroke="#FFFFFF" stroke-width="1.3" stroke-linejoin="round"></path>
+        <circle cx="13" cy="25" r="1.3" fill="#FDE68A"></circle>
+        <circle cx="27" cy="25" r="1.3" fill="#FDE68A"></circle>
+      </svg>
+      <span class="font-extrabold text-sm tracking-tight" data-i18n="brandShort">Shivay Digital</span>
+    </button>
+
+    <!-- Desktop Navigation -->
+    <nav class="hidden md:flex items-center gap-1" aria-label="Primary navigation">
+      <button class="desk-nav-btn active" onclick="showPage(&#39;home&#39;, null, this)" data-i18n="navHome">Home</button>
+      <button class="desk-nav-btn" onclick="showPage(&#39;services&#39;, null, this)" data-i18n="navServices">Services</button>
+      <button class="desk-nav-btn" onclick="showPage(&#39;portfolio&#39;, null, this)" data-i18n="navPortfolio">Portfolio</button>
+      <button class="desk-nav-btn" onclick="showPage(&#39;gallery&#39;, null, this)" data-i18n="navGallery">Gallery</button>
+      <button class="desk-nav-btn" onclick="showPage(&#39;about&#39;, null, this)" data-i18n="navAbout">About</button>
+      <button class="desk-nav-btn" onclick="showPage(&#39;contact&#39;, null, this)" data-i18n="navContact">Contact</button>
+    </nav>
+
+    <div class="flex items-center gap-1.5">
+      <div class="flex items-center p-0.5 rounded-lg border" style="background: var(--surface-low); border-color: var(--border);">
+        <button class="lang-btn active" onclick="setLang(&#39;en&#39;, this)">EN</button>
+        <button class="lang-btn" onclick="setLang(&#39;hi&#39;, this)">हिं</button>
+        <button class="lang-btn" onclick="setLang(&#39;hinglish&#39;, this)">Hinglish</button>
+      </div>
+      <button onclick="toggleDarkMode()" aria-label="Toggle theme" class="w-9 h-9 rounded-lg border flex items-center justify-center" style="background: var(--surface-low); border-color: var(--border);">
+        <span id="themeIcon" class="material-symbols-outlined">dark_mode</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 md:px-6 pt-5 pb-6">
+    <!-- HOME PAGE -->
+    <section id="page-home" class="page active space-y-6">
+      <div class="stage-3d">
+        <div id="hero3d" class="hero-card-3d relative p-5 md:p-7 pt-6">
+          <div class="absolute top-0 left-0 right-0 h-1.5" style="background: var(--ribbon-grad);"></div>
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-5 items-center">
+            <div class="md:col-span-7 space-y-4">
+              <div class="flex items-center justify-between gap-3">
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold" style="background: var(--accent-container); color: var(--on-accent-container);">
+                  <span class="material-symbols-outlined" style="font-size:14px;">view_in_ar</span>
+                  <span data-i18n="kicker">Daily Solutions Agency</span>
+                </span>
+                <div class="cube-wrap md:hidden" aria-hidden="true">
+                  <div class="cube-3d">
+                    <div class="cube-face face-f">3D</div>
+                    <div class="cube-face face-b">SD</div>
+                    <div class="cube-face face-r">AI</div>
+                    <div class="cube-face face-l">SEO</div>
+                    <div class="cube-face face-t">★</div>
+                  </div>
+                </div>
+              </div>
+              <h1 class="text-xl md:text-3xl font-extrabold leading-snug tracking-tight" data-i18n="heroTitle">
+                Grow your business with easy websites, daily Reels, and 24/7 WhatsApp replies.
+              </h1>
+              <p class="text-xs md:text-sm leading-relaxed" style="color: var(--muted);" data-i18n="heroSub">
+                Everything your shop or brand needs—Reels, Websites, WhatsApp Bots &amp; Google Maps SEO. Plans from ₹499 to ₹4,999 INR.
+              </p>
+              <div class="grid grid-cols-2 gap-2.5 pt-1 max-w-sm">
+                <button class="btn-3d-primary text-xs md:text-sm" onclick="openAudit()">
+                  <span class="material-symbols-outlined" style="font-size:17px;">analytics</span>
+                  <span data-i18n="freeAuditBtn">Free Checkup</span>
+                </button>
+                <button class="btn-3d-outline text-xs md:text-sm" onclick="showPage(&#39;contact&#39;)">
+                  <span class="material-symbols-outlined" style="font-size:17px;">call</span>
+                  <span data-i18n="contactBtn">Contact Us</span>
+                </button>
+              </div>
+            </div>
+            <div class="md:col-span-5">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBwizcXkMOyFqKlqsEb2SX4psDVpHbgxrX228p20VeVmYL4eBEmJrRQ4utu4NJkVPEEq5Sisj-7v36H2MUq2cPr72cHLL27cLhCyX6IoUtpTsVhg-cd4ChoFj7kqD72edTMphGmEV52k2crTxe22SmNv1EQKAb9gHPgE_tY960I_NJSl4PAqCsZkmaCPOVBpb5icgc4em4pvofpPXTrBbbg2c-D7riL53yO5X4EEF00EuO4HIn_kPL-JQ" alt="Shivay Digital 3D growth analytics and mobile reels showcase" class="w-full h-44 md:h-56 object-cover rounded-2xl border" style="border-color: var(--border);" data-stitch-original-src="c7ba2c430c22bf15===../../images/agency_growth_3d.jpg">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3D Multi-Color Metric Tiles -->
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+        <div class="card-3d p-4 space-y-1.5" style="background: linear-gradient(145deg, var(--surface) 30%, rgba(37, 99, 235, 0.20) 100%); border-color: #60A5FA; box-shadow: 0 5px 0 -1px #60A5FA, 0 10px 20px -6px rgba(37, 99, 235, 0.16);">
+          <div class="w-8 h-8 rounded-lg flex items-center justify-center" style="background: #DBEAFE; color: #1E40AF;">
+            <span class="material-symbols-outlined" style="font-size:18px;">trending_up</span>
+          </div>
+          <div class="text-2xl font-extrabold tabular-nums" style="color: var(--primary);">+185%</div>
+          <div class="text-xs font-semibold" style="color: var(--muted);" data-i18n="m1">More Customer Enquiries</div>
+        </div>
+        <div class="card-3d p-4 space-y-1.5" style="background: linear-gradient(145deg, var(--surface) 30%, rgba(22, 163, 74, 0.20) 100%); border-color: #4ADE80; box-shadow: 0 5px 0 -1px #4ADE80, 0 10px 20px -6px rgba(22, 163, 74, 0.16);">
+          <div class="w-8 h-8 rounded-lg flex items-center justify-center" style="background: #DCFCE7; color: #166534;">
+            <span class="material-symbols-outlined" style="font-size:18px;">bolt</span>
+          </div>
+          <div class="text-2xl font-extrabold tabular-nums" style="color: var(--primary);">&lt; 60s</div>
+          <div class="text-xs font-semibold" style="color: var(--muted);" data-i18n="m2">Fast WhatsApp Reply</div>
+        </div>
+        <div class="card-3d p-4 space-y-1.5" style="background: linear-gradient(145deg, var(--surface) 30%, rgba(217, 119, 6, 0.22) 100%); border-color: #FBBF24; box-shadow: 0 5px 0 -1px #FBBF24, 0 10px 20px -6px rgba(217, 119, 6, 0.16);">
+          <div class="w-8 h-8 rounded-lg flex items-center justify-center" style="background: #FEF3C7; color: #92400E;">
+            <span class="material-symbols-outlined" style="font-size:18px;">rocket_launch</span>
+          </div>
+          <div class="text-2xl font-extrabold tabular-nums" style="color: var(--accent);">₹499</div>
+          <div class="text-xs font-semibold" style="color: var(--muted);" data-i18n="m3">Starting Plan (INR)</div>
+        </div>
+        <div class="card-3d p-4 space-y-1.5" style="background: linear-gradient(145deg, var(--surface) 30%, rgba(124, 58, 237, 0.20) 100%); border-color: #A78BFA; box-shadow: 0 5px 0 -1px #A78BFA, 0 10px 20px -6px rgba(124, 58, 237, 0.16);">
+          <div class="w-8 h-8 rounded-lg flex items-center justify-center" style="background: #F3E8FF; color: #6B21A8;">
+            <span class="material-symbols-outlined" style="font-size:18px;">workspace_premium</span>
+          </div>
+          <div class="text-2xl font-extrabold tabular-nums" style="color: var(--accent);">₹4,999</div>
+          <div class="text-xs font-semibold" style="color: var(--muted);" data-i18n="m4">Full Monthly Plan</div>
+        </div>
+      </div>
+
+      <!-- SEO & Growth Blog Playbooks -->
+      <div class="space-y-3">
+        <div class="flex items-center justify-between">
+          <h2 class="text-base md:text-lg font-extrabold" data-i18n="blogHeading">Easy Growth Tips</h2>
+          <button onclick="showPage(&#39;services&#39;)" class="text-xs font-bold flex items-center gap-1" style="color: var(--primary);">
+            <span>5 Services</span>
+            <span class="material-symbols-outlined" style="font-size:16px;">arrow_forward</span>
+          </button>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+          <div class="card-3d overflow-hidden" style="background: linear-gradient(135deg, var(--surface) 50%, rgba(236, 72, 153, 0.10) 100%);">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCCy1ceAuLJISL-1f8jC5bOxD645jbqQpJiUjiJYSTFDGua3nLF-0-3QVvHpzn0c1hMg4zp-Rfg9HykDY5PlRE2RsM1eGMDx7nrWqLkCQkCxBA-o1dA2bM9_wWdza1YopcXlH5pVrG-yOMCgF_9lbmC7EKaaxqc4NMAq_hjktdtYtgd0enzXmVcoOkj5Ybb_YJ291fM3oC7CEEFKafXzVOf44_rAcKxwMYvtBPQXFshKR51-PRZuwys" alt="WhatsApp automation chatbot workflow illustration" class="w-full h-36 object-cover border-b" style="border-color: var(--border);" data-stitch-original-src="0da6cb9e8d55b4c9===../../images/whatsapp_bot_3d.jpg">
+            <div class="p-4 space-y-1.5">
+              <h3 class="text-sm font-bold" data-i18n="blog1Title">Save 35% Missed Customers with WhatsApp Auto-Reply</h3>
+              <p class="text-xs leading-relaxed" style="color: var(--muted);" data-i18n="blog1Body">Instant FAQ, Daily Enquiry, and Agent Chatbot reply to every customer day and night.</p>
+            </div>
+          </div>
+          <div class="card-3d overflow-hidden" style="background: linear-gradient(135deg, var(--surface) 50%, rgba(6, 182, 212, 0.11) 100%);">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCimkoZ2JVzUyfQX_-i5r6nLqGUzEKBUuGc4oMZaGe6aVm5A9FBjCUTqEja9AJwgHq_Bx5B_sazPSFKBBsegWdQNcNVXCjgzBYqglKMR0WISfvCFqL0iooS__r4ATxAaNmULq-akslWWvSx12zcZEixJ7WumU3iJzk0auZR6N52_sLbqZgLaZh-KzeGj7uzBJImZ-nlQwhPztQ2lSPpv7-Qnd8Vx57fRCsZFx-Czr2ci-UQdRcHRWwoNU6I" alt="Local SEO and content creation studio illustration" class="w-full h-36 object-cover border-b" style="border-color: var(--border);" data-stitch-original-src="f558c2869deb5c1b===../../images/branding_studio_3d.jpg">
+            <div class="p-4 space-y-1.5">
+              <h3 class="text-sm font-bold" data-i18n="blog2Title">Get Found First on Google Maps</h3>
+              <p class="text-xs leading-relaxed" style="color: var(--muted);" data-i18n="blog2Body">Show up at the top when local people search near them—without spending big on ads.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES PAGE -->
+    <section id="page-services" class="page space-y-4">
+      <div>
+        <h1 class="text-xl md:text-2xl font-extrabold" data-i18n="servicesHeading">Our 5 Main Services</h1>
+        <p class="text-xs md:text-sm mt-1" style="color: var(--muted);" data-i18n="servicesLead">Starting at ₹499 INR · Full monthly growth plan up to ₹4,999 INR.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+        <div class="card-3d p-4" style="background: linear-gradient(135deg, var(--surface) 55%, rgba(37, 99, 235, 0.12) 100%);">
+          <h3 class="text-sm font-bold" style="color: var(--primary);" data-i18n="s1Title">01. Social Media Management</h3>
+          <ul class="mt-2 space-y-1 text-xs" style="color: var(--muted);">
+            <li>• Post &amp; Carousels, Reels, Short-form Videos &amp; Ads</li>
+            <li>• Poster Scripts, Captions, Thumbnails &amp; Banners</li>
+            <li>• Monthly Content Calendar &amp; Viral Hooks</li>
+            <li>• Basic Content Performance Reports</li>
+          </ul>
+        </div>
+        <div class="card-3d p-4" style="background: linear-gradient(135deg, var(--surface) 55%, rgba(219, 39, 119, 0.11) 100%);">
+          <h3 class="text-sm font-bold" style="color: var(--primary);" data-i18n="s2Title">02. Content Creation</h3>
+          <ul class="mt-2 space-y-1 text-xs" style="color: var(--muted);">
+            <li>• Blogs, Articles, Logo, Brochure &amp; Template Design</li>
+            <li>• UGC Videos &amp; Ads, EBooks, Business Content Writing</li>
+            <li>• PDFs, Certificates, AI Avatars, Graphic Design</li>
+            <li>• Monthly Reports &amp; Online Course Creation</li>
+          </ul>
+        </div>
+        <div class="card-3d p-4" style="background: linear-gradient(135deg, var(--surface) 55%, rgba(124, 58, 237, 0.11) 100%);">
+          <h3 class="text-sm font-bold" style="color: var(--accent);" data-i18n="s3Title">03. Web Agency Services</h3>
+          <ul class="mt-2 space-y-1 text-xs" style="color: var(--muted);">
+            <li>• Business &amp; Ecommerce Websites</li>
+            <li>• Web Apps &amp; Self-Care Apps</li>
+            <li>• AI Lead Capture &amp; Powerful Search / Recommendation</li>
+            <li>• Website Maintenance &amp; Optimization</li>
+          </ul>
+        </div>
+        <div class="card-3d p-4" style="background: linear-gradient(135deg, var(--surface) 55%, rgba(16, 185, 129, 0.12) 100%);">
+          <h3 class="text-sm font-bold" style="color: var(--primary);" data-i18n="s4Title">04. Automation &amp; Chatbots</h3>
+          <ul class="mt-2 space-y-1 text-xs" style="color: var(--muted);">
+            <li>• Customer Msg &amp; Enquiry Automation, WhatsApp Support</li>
+            <li>• Lead Capture &amp; Qualification, Email Follow-ups</li>
+            <li>• Data Reporting &amp; Business Workflow Automation</li>
+            <li>• Personal Chatbot: FAQ, Daily Enquiry, Agent Chatbot</li>
+          </ul>
+        </div>
+        <div class="card-3d p-4 md:col-span-2" style="background: linear-gradient(135deg, var(--surface) 55%, rgba(217, 119, 6, 0.12) 100%);">
+          <h3 class="text-sm font-bold" style="color: var(--accent);" data-i18n="s5Title">05. Business Setup &amp; SEO</h3>
+          <ul class="mt-2 space-y-1 text-xs" style="color: var(--muted);">
+            <li>• WhatsApp Business Account Setup &amp; Google Business Account Setup</li>
+            <li>• Basic SEO (On-page Customer Lead Generation)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="space-y-3 pt-1">
+        <div>
+          <h2 class="text-base md:text-lg font-extrabold" data-i18n="whyServicesTitle">Why Your Business Needs These Services</h2>
+          <p class="text-xs mt-0.5" style="color: var(--muted);" data-i18n="whyServicesLead">Customers check online before buying and expect instant replies—here is how each pillar grows your revenue.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+          <div class="card-3d p-3.5 space-y-1" style="background: linear-gradient(135deg, var(--surface) 60%, rgba(37, 99, 235, 0.10) 100%);">
+            <h3 class="text-xs md:text-sm font-bold" style="color: var(--primary);" data-i18n="why1Title">Social Media &amp; Reels Build Instant Trust</h3>
+            <p class="text-xs leading-relaxed" style="color: var(--muted);" data-i18n="why1Body">Consistent Reels and posts put your brand in front of local buyers every day without burning heavy ad budgets.</p>
+          </div>
+          <div class="card-3d p-3.5 space-y-1" style="background: linear-gradient(135deg, var(--surface) 60%, rgba(219, 39, 119, 0.10) 100%);">
+            <h3 class="text-xs md:text-sm font-bold" style="color: var(--primary);" data-i18n="why2Title">Branding &amp; Content Win Higher-Value Clients</h3>
+            <p class="text-xs leading-relaxed" style="color: var(--muted);" data-i18n="why2Body">Clean logos, brochures, and clear messaging make your business look premium so customers choose quality over cheap rates.</p>
+          </div>
+          <div class="card-3d p-3.5 space-y-1" style="background: linear-gradient(135deg, var(--surface) 60%, rgba(124, 58, 237, 0.10) 100%);">
+            <h3 class="text-xs md:text-sm font-bold" style="color: var(--accent);" data-i18n="why3Title">Mobile Website = 24/7 Digital Storefront</h3>
+            <p class="text-xs leading-relaxed" style="color: var(--muted);" data-i18n="why3Body">Social media brings attention, while your fast web app converts visitors into direct leads, bookings, and orders anytime.</p>
+          </div>
+          <div class="card-3d p-3.5 space-y-1" style="background: linear-gradient(135deg, var(--surface) 60%, rgba(16, 185, 129, 0.10) 100%);">
+            <h3 class="text-xs md:text-sm font-bold" style="color: var(--primary);" data-i18n="why4Title">WhatsApp Automation Stops Missed Leads</h3>
+            <p class="text-xs leading-relaxed" style="color: var(--muted);" data-i18n="why4Body">Late replies lose buyers to competitors; 24/7 FAQ and enquiry bots answer in seconds and recover 35%+ lost enquiries.</p>
+          </div>
+          <div class="card-3d p-3.5 space-y-1 md:col-span-2" style="background: linear-gradient(135deg, var(--surface) 60%, rgba(217, 119, 6, 0.10) 100%);">
+            <h3 class="text-xs md:text-sm font-bold" style="color: var(--accent);" data-i18n="why5Title">Google Maps &amp; Local SEO Drive Free Daily Calls</h3>
+            <p class="text-xs leading-relaxed" style="color: var(--muted);" data-i18n="why5Body">Ranking at the top for &#34;near me&#34; searches brings high-intent local calls and walk-in customers without ongoing ad spend.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card-3d p-4 space-y-3" style="background: var(--surface-low);">
+        <h3 class="text-sm font-bold" data-i18n="botDemoTitle">Interactive Chatbot Preview (FAQ · Daily Enquiry · Agent)</h3>
+        <div class="flex gap-1.5">
+          <button class="lang-btn active" onclick="setBot(&#39;faq&#39;, this)">FAQ</button>
+          <button class="lang-btn" onclick="setBot(&#39;enquiry&#39;, this)">Daily Enquiry</button>
+          <button class="lang-btn" onclick="setBot(&#39;agent&#39;, this)">Agent</button>
+        </div>
+        <div id="chatBox" class="space-y-2"></div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO PAGE -->
+    <section id="page-portfolio" class="page space-y-4">
+      <div>
+        <h1 class="text-xl md:text-2xl font-extrabold" data-i18n="portHeading">Client Portfolio</h1>
+        <p class="text-xs md:text-sm mt-1" style="color: var(--muted);" data-i18n="portLead">Verified client ROI across web apps, Reels, branding, and WhatsApp automation.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+        <div class="card-3d p-4 space-y-2" style="background: linear-gradient(135deg, var(--surface) 50%, rgba(37, 99, 235, 0.13) 100%);">
+          <div class="text-xl font-extrabold tabular-nums" style="color: var(--primary);">+210%</div>
+          <h3 class="text-sm font-bold">Mobile E-Commerce &amp; Smart Search</h3>
+          <p class="text-xs" style="color: var(--muted);">Fast Android web app with WhatsApp checkout &amp; search recommendations.</p>
+          <button class="btn-3d-outline text-xs w-full" onclick="openAudit()" data-i18n="reqSimilar">Request Proposal</button>
+        </div>
+        <div class="card-3d p-4 space-y-2" style="background: linear-gradient(135deg, var(--surface) 50%, rgba(219, 39, 119, 0.12) 100%);">
+          <div class="text-xl font-extrabold tabular-nums" style="color: var(--primary);">420K+</div>
+          <h3 class="text-sm font-bold">90-Day Viral Reels &amp; Content Calendar</h3>
+          <p class="text-xs" style="color: var(--muted);">Scripted short-form Reels, viral hooks, thumbnails &amp; monthly reporting.</p>
+          <button class="btn-3d-outline text-xs w-full" onclick="openAudit()" data-i18n="reqSimilar">Request Proposal</button>
+        </div>
+        <div class="card-3d p-4 space-y-2" style="background: linear-gradient(135deg, var(--surface) 50%, rgba(16, 185, 129, 0.13) 100%);">
+          <div class="text-xl font-extrabold tabular-nums" style="color: var(--primary);">94%</div>
+          <h3 class="text-sm font-bold">24/7 WhatsApp Enquiry &amp; FAQ Bot</h3>
+          <p class="text-xs" style="color: var(--muted);">Automated enquiry capture, email follow-ups &amp; live agent handoff.</p>
+          <button class="btn-3d-outline text-xs w-full" onclick="openAudit()" data-i18n="reqSimilar">Request Proposal</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY PAGE -->
+    <section id="page-gallery" class="page space-y-4">
+      <div>
+        <h1 class="text-xl md:text-2xl font-extrabold" data-i18n="galleryHeading">Agency Gallery</h1>
+        <p class="text-xs md:text-sm mt-1" style="color: var(--muted);" data-i18n="galleryLead">Visual showcase of Reels creatives, UI mockups, brand kits, and chatbot flows.</p>
+      </div>
+      <div class="flex gap-1.5 overflow-x-auto pb-1">
+        <button class="lang-btn active" onclick="filterGallery(&#39;all&#39;, this)">All</button>
+        <button class="lang-btn" onclick="filterGallery(&#39;reels&#39;, this)">Reels</button>
+        <button class="lang-btn" onclick="filterGallery(&#39;web&#39;, this)">Web &amp; Apps</button>
+        <button class="lang-btn" onclick="filterGallery(&#39;brand&#39;, this)">Branding</button>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-3" id="galleryGrid">
+        <div class="card-3d overflow-hidden gallery-item" data-cat="reels">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBwizcXkMOyFqKlqsEb2SX4psDVpHbgxrX228p20VeVmYL4eBEmJrRQ4utu4NJkVPEEq5Sisj-7v36H2MUq2cPr72cHLL27cLhCyX6IoUtpTsVhg-cd4ChoFj7kqD72edTMphGmEV52k2crTxe22SmNv1EQKAb9gHPgE_tY960I_NJSl4PAqCsZkmaCPOVBpb5icgc4em4pvofpPXTrBbbg2c-D7riL53yO5X4EEF00EuO4HIn_kPL-JQ" alt="Viral Reels and social growth visual" class="w-full h-28 object-cover border-b" style="border-color: var(--border);" data-stitch-original-src="c7ba2c430c22bf15===../../images/agency_growth_3d.jpg">
+          <div class="p-3 space-y-1">
+            <h3 class="text-xs font-bold">Viral Hook Templates</h3>
+            <p class="text-[11px]" style="color: var(--muted);">30-sec product promos</p>
+          </div>
+        </div>
+        <div class="card-3d overflow-hidden gallery-item" data-cat="web">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCCy1ceAuLJISL-1f8jC5bOxD645jbqQpJiUjiJYSTFDGua3nLF-0-3QVvHpzn0c1hMg4zp-Rfg9HykDY5PlRE2RsM1eGMDx7nrWqLkCQkCxBA-o1dA2bM9_wWdza1YopcXlH5pVrG-yOMCgF_9lbmC7EKaaxqc4NMAq_hjktdtYtgd0enzXmVcoOkj5Ybb_YJ291fM3oC7CEEFKafXzVOf44_rAcKxwMYvtBPQXFshKR51-PRZuwys" alt="WhatsApp chatbot automation visual" class="w-full h-28 object-cover border-b" style="border-color: var(--border);" data-stitch-original-src="0da6cb9e8d55b4c9===../../images/whatsapp_bot_3d.jpg">
+          <div class="p-3 space-y-1">
+            <h3 class="text-xs font-bold">24/7 Lead Bots</h3>
+            <p class="text-[11px]" style="color: var(--muted);">FAQ &amp; agent handoff</p>
+          </div>
+        </div>
+        <div class="card-3d overflow-hidden gallery-item" data-cat="brand">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCimkoZ2JVzUyfQX_-i5r6nLqGUzEKBUuGc4oMZaGe6aVm5A9FBjCUTqEja9AJwgHq_Bx5B_sazPSFKBBsegWdQNcNVXCjgzBYqglKMR0WISfvCFqL0iooS__r4ATxAaNmULq-akslWWvSx12zcZEixJ7WumU3iJzk0auZR6N52_sLbqZgLaZh-KzeGj7uzBJImZ-nlQwhPztQ2lSPpv7-Qnd8Vx57fRCsZFx-Czr2ci-UQdRcHRWwoNU6I" alt="Brand kit and brochure design visual" class="w-full h-28 object-cover border-b" style="border-color: var(--border);" data-stitch-original-src="f558c2869deb5c1b===../../images/branding_studio_3d.jpg">
+          <div class="p-3 space-y-1">
+            <h3 class="text-xs font-bold">Brand Kits &amp; E-Books</h3>
+            <p class="text-[11px]" style="color: var(--muted);">Print &amp; social assets</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT & LEGAL PAGE -->
+    <section id="page-about" class="page space-y-4">
+      <div>
+        <h1 class="text-xl md:text-2xl font-extrabold" data-i18n="aboutHeading">About Shivay Digital Marketing Agency</h1>
+        <p class="text-xs md:text-sm mt-1" style="color: var(--muted);" data-i18n="aboutLead">Also known as Daily Solutions Agency—combining creative growth systems with everyday business automation.</p>
+      </div>
+      <div class="card-3d p-4 md:p-5 space-y-2.5" style="background: linear-gradient(135deg, var(--surface) 50%, rgba(37, 99, 235, 0.12) 100%);">
+        <h2 class="text-sm md:text-base font-extrabold" style="color: var(--primary);" data-i18n="aboutStoryTitle">Who We Are &amp; Why &#34;Daily Solutions Agency&#34;</h2>
+        <p class="text-xs md:text-sm leading-relaxed" style="color: var(--muted);" data-i18n="aboutStoryBody1">Founded by Anuj Bishnoi in Kashipur, Uttarakhand, Shivay Digital Marketing Agency exists to solve the everyday digital bottlenecks faced by local shops, clinics, educators, startups, and D2C brands across India. Instead of selling fragmented services, we unite Social Media Reels, Content Creation, Fast Web Apps, 24/7 WhatsApp Chatbots, and Local SEO under one roof.</p>
+        <p class="text-xs md:text-sm leading-relaxed" style="color: var(--muted);" data-i18n="aboutStoryBody2">With transparent starter setups starting at ₹499 INR and complete monthly growth systems up to ₹4,999 INR, every business gets agency-grade execution without heavy ad spend or technical headaches.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+        <div class="card-3d p-4 space-y-1.5" style="background: linear-gradient(135deg, var(--surface) 55%, rgba(16, 185, 129, 0.12) 100%);">
+          <h3 class="text-sm font-bold" style="color: var(--primary);" data-i18n="aboutMissionTitle">Our Mission</h3>
+          <p class="text-xs leading-relaxed" style="color: var(--muted);" data-i18n="aboutMissionBody">Turn every missed enquiry into an instant WhatsApp conversation, build mobile-first websites that load in seconds on any Android phone, and help local brands rank #1 on Google Maps.</p>
+        </div>
+        <div class="card-3d p-4 space-y-1.5" style="background: linear-gradient(135deg, var(--surface) 55%, rgba(219, 39, 119, 0.11) 100%);">
+          <h3 class="text-sm font-bold" style="color: var(--primary);" data-i18n="aboutWhyTitle">Why Choose Us</h3>
+          <p class="text-xs leading-relaxed" style="color: var(--muted);" data-i18n="aboutWhyBody">Fast 48-hour audit turnaround, multi-language support (English, Hindi &amp; Hinglish), zero-bloat mobile UX, and direct founder support on WhatsApp (+91 7302451931).</p>
+        </div>
+        <div class="card-3d p-4 space-y-1.5" style="background: linear-gradient(135deg, var(--surface) 55%, rgba(124, 58, 237, 0.11) 100%);">
+          <h3 class="text-sm font-bold" style="color: var(--accent);" data-i18n="privacyTitle">Privacy Policy</h3>
+          <p class="text-xs leading-relaxed" style="color: var(--muted);" data-i18n="privacyBody">We collect your name, WhatsApp number, email, and project notes solely to deliver your requested digital audit or proposal. Contact shivay1021@gmail.com to update or remove your details.</p>
+        </div>
+        <div class="card-3d p-4 space-y-1.5" style="background: linear-gradient(135deg, var(--surface) 55%, rgba(217, 119, 6, 0.12) 100%);">
+          <h3 class="text-sm font-bold" style="color: var(--accent);" data-i18n="termsTitle">Terms &amp; Conditions</h3>
+          <p class="text-xs leading-relaxed" style="color: var(--muted);" data-i18n="termsBody">All deliverables under Social Media, Content Creation, Web Services, Automation, and SEO follow agreed written proposals. Final custom assets transfer upon completion.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT PAGE -->
+    <section id="page-contact" class="page space-y-4">
+      <div>
+        <h1 class="text-xl md:text-2xl font-extrabold" data-i18n="contactHeading">Contact Shivay Digital</h1>
+        <p class="text-xs md:text-sm mt-1" style="color: var(--muted);" data-i18n="contactLead">Reach Anuj Bishnoi &amp; Daily Solutions Agency directly on WhatsApp or email.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="card-3d p-4 space-y-2.5 text-xs" style="background: linear-gradient(135deg, var(--surface) 55%, rgba(6, 182, 212, 0.12) 100%);">
+          <h3 class="text-sm font-bold" data-i18n="directChannels">Direct Contact &amp; Address</h3>
+          <div><strong>WhatsApp:</strong> <a href="https://wa.me/917302451931" style="color: var(--primary);">+91 7302451931</a></div>
+          <div><strong>Business A/C:</strong> <a href="https://wa.me/919259638078" style="color: var(--primary);">+91 9259638078</a></div>
+          <div><strong>Email:</strong> <a href="mailto:shivay1021@gmail.com" style="color: var(--primary);">shivay1021@gmail.com</a></div>
+          <div style="color: var(--muted);"><strong>Address:</strong> अनुज विश्नोई, C/O Yash Cloth House, Front of Vaishali Colony, Sugar Factory Road, Kashipur, Uttarakhand 244713</div>
+          <div class="rounded-xl overflow-hidden border" style="border-color: var(--border);">
+            <iframe title="Yash Cloth House Kashipur Map" src="https://maps.google.com/maps?q=Yash+Cloth+House+Vaishali+Colony+Sugar+Factory+Road+Kashipur+Uttarakhand+244713&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed" class="w-full h-44 border-0" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+          <div class="grid grid-cols-2 gap-2 pt-1">
+            <a class="btn-3d-outline text-xs" href="geo:0,0?q=Yash+Cloth+House,+Vaishali+Colony,+Sugar+Factory+Road,+Kashipur,+Uttarakhand+244713">
+              <span class="material-symbols-outlined" style="font-size:17px;">directions</span>
+              <span>Open Maps</span>
+            </a>
+            <button type="button" class="btn-3d-outline text-xs" onclick="copyAddress(this)">
+              <span class="material-symbols-outlined" style="font-size:17px;">content_copy</span>
+              <span>Copy Address</span>
+            </button>
+          </div>
+          <a class="btn-3d-wa text-xs w-full" target="_blank" rel="noopener noreferrer" href="https://wa.me/917302451931?text=Hello%20Shivay%20Digital%20Marketing%20Agency!%20I%20would%20like%20a%20Free%20Audit.">
+            <span class="material-symbols-outlined" style="font-size:18px;">chat</span>
+            <span>WhatsApp Now (7302451931)</span>
+          </a>
+        </div>
+        <div class="card-3d p-4" style="background: linear-gradient(135deg, var(--surface) 55%, rgba(124, 58, 237, 0.10) 100%);">
+          <h3 class="text-sm font-bold mb-3" data-i18n="sendMessage">Send Enquiry</h3>
+          <form onsubmit="submitContact(event)" class="space-y-2.5">
+            <div id="contactOk" class="hidden p-3 rounded-lg text-xs font-semibold" style="background: rgba(21,128,61,0.14); color: var(--wa);"></div>
+            <input id="cName" type="text" placeholder="Your name *" required class="w-full rounded-lg text-xs px-3 py-2.5 border" style="background: var(--bg); border-color: var(--border); color: var(--text);">
+            <input id="cPhone" type="tel" placeholder="WhatsApp / Phone *" required class="w-full rounded-lg text-xs px-3 py-2.5 border" style="background: var(--bg); border-color: var(--border); color: var(--text);">
+            <input id="cEmail" type="email" placeholder="Email *" required class="w-full rounded-lg text-xs px-3 py-2.5 border" style="background: var(--bg); border-color: var(--border); color: var(--text);">
+            <textarea id="cMsg" rows="3" placeholder="Project details..." class="w-full rounded-lg text-xs px-3 py-2.5 border" style="background: var(--bg); border-color: var(--border); color: var(--text);"></textarea>
+            <button type="submit" class="btn-3d-primary w-full text-xs" data-i18n="submitBtn">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating WhatsApp Button -->
+  <a class="fixed right-3 bottom-16 md:bottom-5 z-40 rounded-full px-4 py-2.5 text-xs font-bold flex items-center gap-1.5" style="background: var(--wa); color: #FFFFFF; box-shadow: 0 4px 0 var(--wa-depth), 0 8px 18px rgba(0,0,0,0.22);" target="_blank" rel="noopener noreferrer" href="https://wa.me/917302451931?text=Hello%20Shivay%20Digital%20Marketing%20Agency!%20I%20want%20a%20Free%20Audit.">
+    <span class="material-symbols-outlined" style="font-size:18px;">chat</span>
+    <span>WhatsApp</span>
+  </a>
+
+  <!-- Bottom Android AppsGeyser Tab Bar -->
+  <nav class="md:hidden fixed bottom-0 left-0 right-0 z-40 h-14 grid grid-cols-6 border-t" style="background: var(--surface); border-color: var(--border); border-top: 2px solid transparent; border-image: var(--ribbon-grad) 1; padding-bottom: env(safe-area-inset-bottom, 0px);">
+    <button class="tab-btn active" onclick="showPage(&#39;home&#39;, this)"><span class="material-symbols-outlined">home</span><span class="text-[10px]" data-i18n="navHome">Home</span></button>
+    <button class="tab-btn" onclick="showPage(&#39;services&#39;, this)"><span class="material-symbols-outlined">bolt</span><span class="text-[10px]" data-i18n="navServices">Services</span></button>
+    <button class="tab-btn" onclick="showPage(&#39;portfolio&#39;, this)"><span class="material-symbols-outlined">work</span><span class="text-[10px]" data-i18n="navPortfolio">Portfolio</span></button>
+    <button class="tab-btn" onclick="showPage(&#39;gallery&#39;, this)"><span class="material-symbols-outlined">collections</span><span class="text-[10px]" data-i18n="navGallery">Gallery</span></button>
+    <button class="tab-btn" onclick="showPage(&#39;about&#39;, this)"><span class="material-symbols-outlined">info</span><span class="text-[10px]" data-i18n="navAbout">About</span></button>
+    <button class="tab-btn" onclick="showPage(&#39;contact&#39;, this)"><span class="material-symbols-outlined">call</span><span class="text-[10px]" data-i18n="navContact">Contact</span></button>
+  </nav>
+
+  <!-- Free Audit Modal -->
+  <div id="auditModal" class="modal-backdrop" onclick="closeAudit(event)">
+    <div class="w-full max-w-md rounded-2xl p-5 border space-y-3" style="background: var(--surface); border-color: var(--border); box-shadow: var(--card-shadow);" onclick="event.stopPropagation()">
+      <div class="flex items-center justify-between">
+        <h2 class="text-base font-extrabold" data-i18n="auditTitle">Free Digital Audit</h2>
+        <button onclick="closeAudit()" class="w-8 h-8 rounded-lg border flex items-center justify-center" style="border-color: var(--border);">
+          <span class="material-symbols-outlined" style="font-size:18px;">close</span>
+        </button>
+      </div>
+      <div id="auditOk" class="hidden p-3 rounded-lg text-xs font-semibold" style="background: rgba(21,128,61,0.14); color: var(--wa);"></div>
+      <form onsubmit="submitAudit(event)" class="space-y-2.5">
+        <input id="aName" type="text" placeholder="Your Name *" required class="w-full rounded-lg text-xs px-3 py-2.5 border" style="background: var(--bg); border-color: var(--border); color: var(--text);">
+        <input id="aPhone" type="tel" placeholder="WhatsApp Number *" required class="w-full rounded-lg text-xs px-3 py-2.5 border" style="background: var(--bg); border-color: var(--border); color: var(--text);">
+        <input id="aEmail" type="email" placeholder="Email *" required class="w-full rounded-lg text-xs px-3 py-2.5 border" style="background: var(--bg); border-color: var(--border); color: var(--text);">
+        <select id="aService" class="w-full rounded-lg text-xs px-3 py-2.5 border" style="background: var(--bg); border-color: var(--border); color: var(--text);">
+          <option>Social Media Management</option>
+          <option>Content Creation</option>
+          <option>Web Agency Services</option>
+          <option>Automation &amp; Chatbots</option>
+          <option>Business Setup &amp; SEO</option>
+        </select>
+        <button type="submit" class="btn-3d-primary w-full text-xs" data-i18n="submitAudit">Submit Free Audit Request</button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const DICT = {
+      en: {
+        brandShort: "Shivay Digital", kicker: "Daily Solutions Agency",
+        heroTitle: "Grow your business with easy websites, daily Reels, and 24/7 WhatsApp replies.",
+        heroSub: "Everything your shop or brand needs—Reels, Websites, WhatsApp Bots & Google Maps SEO. Plans from ₹499 to ₹4,999 INR.",
+        freeAuditBtn: "Free Checkup", contactBtn: "Contact Us",
+        m1: "More Customer Enquiries", m2: "Fast WhatsApp Reply", m3: "Starting Plan (INR)", m4: "Full Monthly Plan",
+        blogHeading: "Easy Growth Tips",
+        blog1Title: "Save 35% Missed Customers with WhatsApp Auto-Reply",
+        blog1Body: "Instant FAQ, Daily Enquiry, and Agent Chatbot reply to every customer day and night.",
+        blog2Title: "Get Found First on Google Maps",
+        blog2Body: "Show up at the top when local people search near them—without spending big on ads.",
+        servicesHeading: "Our 5 Main Services",
+        servicesLead: "Starting at ₹499 INR · Full monthly growth plan up to ₹4,999 INR.",
+        s1Title: "01. Social Media Management", s2Title: "02. Content Creation",
+        s3Title: "03. Web Agency Services", s4Title: "04. Automation & Chatbots", s5Title: "05. Business Setup & SEO",
+        whyServicesTitle: "Why Your Business Needs These Services",
+        whyServicesLead: "Customers check online before buying and want quick replies—see how each service brings more sales.",
+        why1Title: "Social Media & Reels Build Quick Trust",
+        why1Body: "Daily Reels and posts show your shop or brand to local buyers every day without big ad costs.",
+        why2Title: "Good Design & Content Bring Better Clients",
+        why2Body: "Clean logos, brochures, and clear words make your business look trustworthy, so buyers pick quality.",
+        why3Title: "Mobile Website = 24/7 Online Shop",
+        why3Body: "Social media brings people in, and your fast website turns them into calls, bookings, and orders anytime.",
+        why4Title: "WhatsApp Auto-Reply Stops Lost Enquiries",
+        why4Body: "Slow replies make buyers leave; 24/7 chatbots reply in seconds and save 35%+ missed customers.",
+        why5Title: "Google Maps & SEO Bring Free Daily Calls",
+        why5Body: "Coming first in \"near me\" searches brings direct phone calls and shop visits without paying for daily ads.",
+        botDemoTitle: "Try Our Chatbot (FAQ · Daily Enquiry · Agent)", portHeading: "Our Work",
+        portLead: "Real websites, Reels, branding, and WhatsApp bots we built for clients.",
+        galleryHeading: "Work Gallery",
+        galleryLead: "See our Reels designs, website screens, brand logos, and chatbot demos.",
+        reqSimilar: "Ask for Price", aboutHeading: "About Shivay Digital Marketing Agency",
+        aboutLead: "Also called Daily Solutions Agency—we make online growth simple for every business.",
+        aboutStoryTitle: "Who We Are & Why \"Daily Solutions Agency\"",
+        aboutStoryBody1: "Started by Anuj Bishnoi in Kashipur, Uttarakhand, Shivay Digital Marketing Agency helps local shops, clinics, teachers, startups, and brands grow online. Instead of going to five different people, you get Reels, Content, Websites, 24/7 WhatsApp Bots, and Google Maps SEO in one place.",
+        aboutStoryBody2: "With simple plans starting at ₹499 INR and full monthly plans up to ₹4,999 INR, any business can get great online results without tech stress or big ad bills.",
+        aboutMissionTitle: "Our Goal",
+        aboutMissionBody: "Reply to every customer on WhatsApp in seconds, build fast websites that open smoothly on any phone, and put local businesses at #1 on Google Maps.",
+        aboutWhyTitle: "Why Work With Us",
+        aboutWhyBody: "Free 48-hour website checkup, easy support in English, Hindi & Hinglish, fast mobile pages, and direct help from the founder on WhatsApp (+91 7302451931).",
+        privacyTitle: "Privacy Policy",
+        privacyBody: "We only use your name, WhatsApp number, email, and notes to reply to your request. Email shivay1021@gmail.com anytime to update or delete your info.",
+        termsTitle: "Terms & Conditions",
+        termsBody: "All work for Social Media, Content, Websites, Bots, and SEO is done as agreed in writing. Final files are handed over to you once completed.",
+        contactHeading: "Contact Us", contactLead: "Message Anuj Bishnoi & Daily Solutions Agency directly on WhatsApp or email.",
+        directChannels: "Phone, WhatsApp & Address", sendMessage: "Send Message", submitBtn: "Send Message",
+        navHome: "Home", navServices: "Services", navPortfolio: "Portfolio", navGallery: "Gallery", navAbout: "About", navContact: "Contact",
+        auditTitle: "Free Business Checkup", submitAudit: "Send Free Request"
+      },
+      hi: {
+        brandShort: "शिवाय डिजिटल", kicker: "डेली सॉल्यूशंस एजेंसी",
+        heroTitle: "आसान वेबसाइट, रोज़ाना रील्स और 24/7 व्हाट्सएप जवाब से अपना बिज़नेस बढ़ाएं।",
+        heroSub: "आपकी दुकान या ब्रांड के लिए सब कुछ—रील्स, वेबसाइट, व्हाट्सएप बॉट और गूगल मैप्स। प्लान ₹499 से ₹4,999 INR।",
+        freeAuditBtn: "फ्री जांच कराएं", contactBtn: "संपर्क करें",
+        m1: "ज़्यादा ग्राहक पूछताछ", m2: "तेज़ व्हाट्सएप जवाब", m3: "शुरुआती प्लान (INR)", m4: "पूरा मासिक प्लान",
+        blogHeading: "बिज़नेस बढ़ाने के आसान तरीके",
+        blog1Title: "व्हाट्सएप ऑटो-रिप्लाई से 35% छूटे ग्राहक बचाएं",
+        blog1Body: "FAQ, दैनिक पूछताछ और एजेंट बॉट दिन-रात हर ग्राहक को तुरंत जवाब देते हैं।",
+        blog2Title: "गूगल मैप्स पर सबसे ऊपर दिखें",
+        blog2Body: "जब लोग अपने पास की दुकान खोजें तो बिना बड़े विज्ञापन खर्च के सबसे ऊपर आएं।",
+        servicesHeading: "हमारी 5 मुख्य सेवाएं",
+        servicesLead: "शुरुआत ₹499 INR से · पूरा मासिक प्लान ₹4,999 INR तक।",
+        s1Title: "01. सोशल मीडिया प्रबंधन", s2Title: "02. कंटेंट क्रिएशन",
+        s3Title: "03. वेब एजेंसी सेवाएं", s4Title: "04. ऑटोमेशन और चैटबॉट्स", s5Title: "05. बिज़नेस सेटअप और SEO",
+        whyServicesTitle: "आपके बिज़नेस के लिए ये सेवाएं क्यों ज़रूरी हैं",
+        whyServicesLead: "ग्राहक खरीदने से पहले ऑनलाइन देखते हैं और तुरंत जवाब चाहते हैं—जानिए हर सेवा से बिक्री कैसे बढ़ती है।",
+        why1Title: "सोशल मीडिया और रील्स से जल्दी भरोसा बनता है",
+        why1Body: "रोज़ाना रील्स और पोस्ट बिना ज़्यादा खर्च के आपकी दुकान को स्थानीय ग्राहकों तक पहुंचाते हैं।",
+        why2Title: "अच्छे डिज़ाइन से बेहतर ग्राहक मिलते हैं",
+        why2Body: "साफ लोगो और आसान जानकारी से आपका काम भरोसेमंद दिखता है, जिससे ग्राहक क्वालिटी चुनते हैं।",
+        why3Title: "मोबाइल वेबसाइट = 24/7 ऑनलाइन दुकान",
+        why3Body: "सोशल मीडिया से लोग आते हैं, और तेज़ वेबसाइट उन्हें सीधे कॉल, बुकिंग और ऑर्डर में बदलती है।",
+        why4Title: "व्हाट्सएप ऑटो-रिप्लाई से ग्राहक नहीं छूटते",
+        why4Body: "देर से जवाब देने पर ग्राहक चले जाते हैं; 24/7 बॉट सेकंडों में जवाब देकर 35%+ ग्राहक बचाता है।",
+        why5Title: "गूगल मैप्स और SEO से रोज़ाना फ्री कॉल",
+        why5Body: "\"near me\" खोज में सबसे ऊपर आने से बिना रोज़ विज्ञापन दिए सीधी कॉल और ग्राहक आते हैं।",
+        botDemoTitle: "चैटबॉट चलाकर देखें (FAQ · दैनिक पूछताछ · एजेंट)", portHeading: "हमारा काम",
+        portLead: "क्लाइंट्स के लिए बनाई गई वेबसाइट, रील्स, ब्रांडिंग और व्हाट्सएप बॉट्स।",
+        galleryHeading: "काम की गैलरी",
+        galleryLead: "हमारे रील्स डिज़ाइन, वेबसाइट स्क्रीन, लोगो और चैटबॉट डेमो देखें।",
+        reqSimilar: "कीमत पूछें", aboutHeading: "शिवाय डिजिटल मार्केटिंग एजेंसी के बारे में",
+        aboutLead: "डेली सॉल्यूशंस एजेंसी—हम हर बिज़नेस के लिए ऑनलाइन ग्रोथ को आसान बनाते हैं।",
+        aboutStoryTitle: "हम कौन हैं और \"डेली सॉल्यूशंस एजेंसी\" क्यों",
+        aboutStoryBody1: "काशीपुर, उत्तराखंड में अनुज विश्नोई द्वारा शुरू की गई शिवाय डिजिटल मार्केटिंग एजेंसी लोकल दुकानों, क्लीनिक, टीचर्स, स्टार्टअप्स और ब्रांड्स को ऑनलाइन बढ़ने में मदद करती है। अलग-अलग जगह भटकने के बजाय आपको रील्स, कंटेंट, वेबसाइट, 24/7 व्हाट्सएप बॉट और गूगल मैप्स SEO एक ही जगह मिलता है।",
+        aboutStoryBody2: "₹499 INR के आसान शुरुआती प्लान और ₹4,999 INR तक के पूरे मासिक प्लान के साथ, कोई भी बिज़नेस बिना तकनीकी झंझट के बढ़िया ऑनलाइन नतीजे पा सकता है।",
+        aboutMissionTitle: "हमारा लक्ष्य",
+        aboutMissionBody: "व्हाट्सएप पर हर ग्राहक को सेकंडों में जवाब देना, हर फोन पर तेज़ी से खुलने वाली वेबसाइट बनाना और लोकल बिज़नेस को गूगल मैप्स पर #1 लाना।",
+        aboutWhyTitle: "हमारे साथ काम क्यों करें",
+        aboutWhyBody: "48 घंटे में फ्री जांच, English, हिंदी और Hinglish में आसान मदद, हल्की मोबाइल साइट और व्हाट्सएप (+91 7302451931) पर सीधे फाउंडर से बात।",
+        privacyTitle: "गोपनीयता नीति",
+        privacyBody: "हम आपका नाम, व्हाट्सएप नंबर और ईमेल सिर्फ आपके सवाल का जवाब देने के लिए लेते हैं। जानकारी हटाने के लिए shivay1021@gmail.com पर लिखें।",
+        termsTitle: "नियम एवं शर्तें",
+        termsBody: "सोशल मीडिया, कंटेंट, वेबसाइट, बॉट और SEO का सारा काम लिखित बात के अनुसार होता है। काम पूरा होने पर सभी फाइलें आपको दे दी जाती हैं।",
+        contactHeading: "संपर्क करें", contactLead: "अनुज विश्नोई और डेली सॉल्यूशंस एजेंसी से सीधे व्हाट्सएप या ईमेल पर बात करें।",
+        directChannels: "फोन, व्हाट्सएप और पता", sendMessage: "मैसेज भेजें", submitBtn: "मैसेज भेजें",
+        navHome: "होम", navServices: "सेवाएं", navPortfolio: "पोर्टफोलियो", navGallery: "गैलरी", navAbout: "परिचय", navContact: "संपर्क",
+        auditTitle: "फ्री बिज़नेस जांच", submitAudit: "फ्री रिक्वेस्ट भेजें"
+      },
+      hinglish: {
+        brandShort: "Shivay Digital", kicker: "Daily Solutions Agency",
+        heroTitle: "Aasaan website, daily Reels aur 24/7 WhatsApp reply se apna business badhayein.",
+        heroSub: "Aapki dukaan ya brand ke liye sab kuch—Reels, Website, WhatsApp Bot aur Google Maps. Plans ₹499 se ₹4,999 INR.",
+        freeAuditBtn: "Free Checkup Lein", contactBtn: "Contact Karein",
+        m1: "Zyada Customer Calls", m2: "Fast WhatsApp Reply", m3: "Starting Plan (INR)", m4: "Full Monthly Plan",
+        blogHeading: "Business Badhane Ke Aasaan Tips",
+        blog1Title: "WhatsApp Auto-Reply Se 35% Chhoote Customer Bachayein",
+        blog1Body: "FAQ, Daily Enquiry aur Agent Bot din-raat har customer ko turant reply dete hain.",
+        blog2Title: "Google Maps Par Sabse Upar Dikhein",
+        blog2Body: "Jab log apne paas ki dukaan search karein toh bina bade ad kharch ke top par aayein.",
+        servicesHeading: "Hamari 5 Main Services",
+        servicesLead: "Shuruat ₹499 INR se · Full monthly plan ₹4,999 INR tak.",
+        s1Title: "01. Social Media Management", s2Title: "02. Content Creation",
+        s3Title: "03. Web Agency Services", s4Title: "04. Automation & Chatbots", s5Title: "05. Business Setup & SEO",
+        whyServicesTitle: "Aapke Business Ke Liye Yeh Services Kyun Zaroori Hain",
+        whyServicesLead: "Customer kharidne se pehle online check karta hai aur turant reply chahta hai—har service se sales kaise badhti hai.",
+        why1Title: "Social Media & Reels Se Jaldi Trust Banta Hai",
+        why1Body: "Daily Reels aur posts bina zyada kharch ke aapki dukaan ko local customers ke saamne laate hain.",
+        why2Title: "Achhe Design Se Better Customers Milte Hain",
+        why2Body: "Saaf logo aur aasaan jaankari se aapka kaam bharosemand dikhta hai, jisse log quality chunte hain.",
+        why3Title: "Mobile Website = 24/7 Online Dukaan",
+        why3Body: "Social media se log aate hain, aur fast website unhe seedhe call, booking aur order mein badalti hai.",
+        why4Title: "WhatsApp Auto-Reply Se Koi Customer Nahi Chhoot-ta",
+        why4Body: "Late reply se customer chale jaate hain; 24/7 bot seconds mein reply karke 35%+ customers bachata hai.",
+        why5Title: "Google Maps & SEO Se Rozana Free Calls",
+        why5Body: "\"Near me\" search mein top par aane se bina daily ad diye seedhe calls aur dukaan par customers aate hain.",
+        botDemoTitle: "Chatbot Chala Kar Dekhein (FAQ · Daily Enquiry · Agent)", portHeading: "Hamara Kaam",
+        portLead: "Clients ke liye banayi gayi websites, Reels, branding aur WhatsApp bots.",
+        galleryHeading: "Kaam Ki Gallery",
+        galleryLead: "Hamare Reels designs, website screens, logos aur chatbot demos dekhein.",
+        reqSimilar: "Rate Poochein", aboutHeading: "About Shivay Digital Marketing Agency",
+        aboutLead: "Daily Solutions Agency—hum har business ke liye online growth ko aasaan banate hain.",
+        aboutStoryTitle: "Hum Kaun Hain & \"Daily Solutions Agency\" Kyun",
+        aboutStoryBody1: "Kashipur, Uttarakhand mein Anuj Bishnoi dwara shuru ki gayi Shivay Digital Marketing Agency local dukaanon, clinics, teachers, startups aur brands ko online badhne mein madad karti hai. Alag-alag jagah bhatakne ke bajay aapko Reels, Content, Website, 24/7 WhatsApp Bot aur Google Maps SEO ek hi jagah milta hai.",
+        aboutStoryBody2: "₹499 INR ke aasaan starting plan aur ₹4,999 INR tak ke full monthly plan ke saath, koi bhi business bina tech jhanjhat ke badhiya online results paa sakta hai.",
+        aboutMissionTitle: "Hamara Goal",
+        aboutMissionBody: "WhatsApp par har customer ko seconds mein reply dena, har phone par fast khulne wali website banana aur local business ko Google Maps par #1 laana.",
+        aboutWhyTitle: "Hamare Saath Kaam Kyun Karein",
+        aboutWhyBody: "48 ghante mein free checkup, English, Hindi aur Hinglish mein aasaan help, halki mobile site aur WhatsApp (+91 7302451931) par seedhe founder se baat.",
+        privacyTitle: "Privacy Policy",
+        privacyBody: "Hum aapka naam, WhatsApp number aur email sirf aapke sawaal ka jawaab dene ke liye lete hain. Info hatane ke liye shivay1021@gmail.com par likhein.",
+        termsTitle: "Terms & Conditions",
+        termsBody: "Social Media, Content, Website, Bot aur SEO ka saara kaam likhit baat ke hisaab se hota hai. Kaam poora hone par saari files aapko mil jaati hain.",
+        contactHeading: "Contact Karein", contactLead: "Anuj Bishnoi & Daily Solutions Agency se seedhe WhatsApp ya email par baat karein.",
+        directChannels: "Phone, WhatsApp & Address", sendMessage: "Message Bhejein", submitBtn: "Message Bhejein",
+        navHome: "Home", navServices: "Services", navPortfolio: "Portfolio", navGallery: "Gallery", navAbout: "About", navContact: "Contact",
+        auditTitle: "Free Business Checkup", submitAudit: "Free Request Bhejein"
+      }
+    };
+    const BOT_FLOWS = {
+      faq: [
+        { s: "user", t: "Consultation timing & pricing?" },
+        { s: "bot", t: "Mon–Sat, 10 AM–7 PM IST. Starter setups start at ₹499 INR and full monthly plans at ₹4,999 INR." }
+      ],
+      enquiry: [
+        { s: "user", t: "I need an e-commerce site + WhatsApp bot." },
+        { s: "bot", t: "Great! Enquiry tagged #WEB-BOT. Our team at Kashipur will ping you on WhatsApp (+91 7302451931)." }
+      ],
+      agent: [
+        { s: "user", t: "Connect me to Local SEO strategist." },
+        { s: "bot", t: "Transferred to SEO desk—ready to audit your Google Business profile!" }
+      ]
+    };
+
+    function filterGallery(cat, btn) {
+      if (btn) {
+        btn.parentElement.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+      }
+      document.querySelectorAll('.gallery-item').forEach(item => {
+        item.style.display = (cat === 'all' || item.getAttribute('data-cat') === cat) ? 'block' : 'none';
+      });
+    }
+    function toggleDarkMode() {
+      const dark = document.documentElement.classList.toggle('dark');
+      document.getElementById('themeIcon').textContent = dark ? 'light_mode' : 'dark_mode';
+    }
+    function setLang(lang, btn) {
+      document.querySelectorAll('header .lang-btn').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+      const bundle = DICT[lang] || DICT.en;
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (bundle[key]) el.textContent = bundle[key];
+      });
+    }
+    function showPage(id, tabBtn, deskBtn) {
+      document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+      document.getElementById('page-' + id).classList.add('active');
+      document.querySelectorAll('nav .tab-btn').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('header .desk-nav-btn').forEach(b => b.classList.remove('active'));
+      if (tabBtn) tabBtn.classList.add('active');
+      if (deskBtn) deskBtn.classList.add('active');
+      window.scrollTo(0, 0);
+    }
+    function setBot(mode, btn) {
+      if (btn) {
+        btn.parentElement.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+      }
+      const box = document.getElementById('chatBox');
+      box.innerHTML = BOT_FLOWS[mode].map(m =>
+        `<div class="p-2.5 rounded-xl text-xs max-w-[85%] ${m.s === 'user' ? 'ml-auto font-semibold' : ''}" style="${m.s === 'user' ? 'background: var(--primary); color: var(--on-primary);' : 'background: var(--surface); border: 1px solid var(--border);'}">${m.t}</div>`
+      ).join('');
+    }
+    setBot('faq');
+
+    const hero3d = document.getElementById('hero3d');
+    if (hero3d) {
+      hero3d.addEventListener('pointermove', (e) => {
+        const rect = hero3d.getBoundingClientRect();
+        const x = (e.clientX - rect.left) / rect.width - 0.5;
+        const y = (e.clientY - rect.top) / rect.height - 0.5;
+        hero3d.style.transform = `rotateY(${x * 5}deg) rotateX(${-y * 5}deg)`;
+      });
+      hero3d.addEventListener('pointerleave', () => {
+        hero3d.style.transform = 'rotateY(0deg) rotateX(0deg)';
+      });
+    }
+
+    function openAudit() { document.getElementById('auditModal').classList.add('open'); }
+    function closeAudit(e) { if (!e || e.target.id === 'auditModal') document.getElementById('auditModal').classList.remove('open'); }
+    function submitAudit(e) {
+      e.preventDefault();
+      const ok = document.getElementById('auditOk');
+      ok.classList.remove('hidden');
+      ok.textContent = 'Audit request logged! Shivay Digital (+91 7302451931) will contact you within 48 hours.';
+      e.target.reset();
+    }
+    function submitContact(e) {
+      e.preventDefault();
+      const ok = document.getElementById('contactOk');
+      ok.classList.remove('hidden');
+      ok.textContent = 'Message received! Anuj Bishnoi & team will reply via WhatsApp (+91 7302451931) or email.';
+      e.target.reset();
+    }
+    function copyAddress(btn) {
+      const addr = 'Anuj Bishnoi, C/O Yash Cloth House, Front of Vaishali Colony, Sugar Factory Road, Kashipur, Uttarakhand 244713';
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(addr);
+        }
+      } catch (err) {}
+      const label = btn.querySelector('span:last-child');
+      if (label) {
+        const orig = label.textContent;
+        label.textContent = 'Copied!';
+        setTimeout(() => { label.textContent = orig; }, 1800);
+      }
+    }
+  </script>
+
+
+</body></html>
